@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7fafd;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 5rem 2rem;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0;
+  }
+
+  .card {
+    padding: 2rem 1.5rem;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+
+  .header-title h1 {
+    font-size: 2rem;
+  }
+
+  .header button {
+    font-size: 1.3rem;
+  }
+
+  .item {
+    padding: 1.2rem;
+    gap: 1rem;
+  }
+
+  .item-text {
+    font-size: 1.4rem;
+  }
+
+  .avatar {
+    width: 4rem;
+    height: 4rem;
+    min-width: 4rem;
+  }
+}
